@@ -7,12 +7,16 @@ Unity/Graphics proggrammer
 I am a unity/graphics developer. My path to it began with the development and release of a VR simulator. After the release of the simulator, there was a gap of a couple of years where I tried myself in many areas related to graphics, but most of all I was hooked by Realtime PBR graphics! From February 2019 to the present time, I have been studying writing graphics on Unity. I am currently looking for a job!
 
 * 🌍  I'm based in Russia
+* 🖥️  See my second account [Gitlab](https://gitlab.com/localman)
 * 🖥️  See my portfolio at [ArtStation](https://www.artstation.com/gervand)
 * :notebook:  See my gist's at [Gist](https://gist.github.com/8bitniksis)
 * ✉️  You can contact me at [nik.zalesoff@yandex.ru](mailto:nik.zalesoff@yandex.ru)
 * 🚀  I'm currently working on [Rendering](http://github.com/Levelimme/Lilac.RenderingSRP)
 * 🧠  I'm learning HLSL, C#, Realtime Graphics
 * 🤝  I'm open to collaborating on Realtime Graphics, Engines
+
+* My certificates [Certificate](https://github.com/8bitniksis/certificates/tree/main)
+* My projects [Projects](https://github.com/8bitniksis/UniversityProjects)
 
 ### Skills
 
