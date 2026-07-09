@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Unity/Graphics proggrammer
 --------------------------
 
-I am a unity/graphics developer. My path to it began with the development and release of a VR simulator. After the release of the simulator, there was a gap of a couple of years where I tried myself in many areas related to graphics, but most of all I was hooked by Realtime PBR graphics! From February 2019 to the present time, I have been studying writing graphics on Unity. I am currently looking for a job!
+I am a unity/graphics developer/.net/python. My path to it began with the development and release of a VR simulator. After the release of the simulator, there was a gap of a couple of years where I tried myself in many areas related to graphics, but most of all I was hooked by Realtime PBR graphics! From February 2019 to the present time, I have been studying writing graphics on Unity. I am currently looking for a job!
 
 * 🌍  I'm based in Russia
 * 🖥️  See my second account [Gitlab](https://gitlab.com/localman)
