@@ -1,35 +1,174 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Nikita
-==============================================================================================================================
+<div align="center">
 
-Unity/Graphics proggrammer
---------------------------
+# Nikita
 
-I am a unity/graphics developer/.net/python. My path to it began with the development and release of a VR simulator. After the release of the simulator, there was a gap of a couple of years where I tried myself in many areas related to graphics, but most of all I was hooked by Realtime PBR graphics! From February 2019 to the present time, I have been studying writing graphics on Unity. I am currently looking for a job!
+### Unity Developer • .NET Backend Developer
 
-* 🌍  I'm based in Russia
-* 🖥️  See my second account [Gitlab](https://gitlab.com/localman)
-* 🖥️  See my portfolio at [ArtStation](https://www.artstation.com/gervand)
-* :notebook:  See my gist's at [Gist](https://gist.github.com/8bitniksis)
-* ✉️  You can contact me at [nik.zalesoff@yandex.ru](mailto:nik.zalesoff@yandex.ru)
-* 🚀  I'm currently working on [Rendering](http://github.com/Levelimme/Lilac.RenderingSRP)
-* 🧠  I'm learning HLSL, C#, Realtime Graphics
-* 🤝  I'm open to collaborating on Realtime Graphics, Engines
+Building scalable backend services and gameplay systems with C#.
 
-* My certificates [Certificate](https://github.com/8bitniksis/certificates/tree/main)
-* My projects [Projects](https://github.com/8bitniksis/UniversityProjects)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=flat&logo=telegram)](https://t.me/senderst)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-black?style=flat)](#)
 
-### Skills
+</div>
 
+---
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" width="36" height="36" alt="Arduino" /></a><a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/blender-colored.svg" width="36" height="36" alt="Blender" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" height="36" alt="TensorFlow" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
+## About Me
+
+I'm a software developer specializing in **Unity** and **.NET**.
+
+I enjoy designing maintainable software, building backend APIs, and creating gameplay systems with clean architecture principles. I focus on writing code that is readable, testable, and scalable.
+
+### Areas of Interest
+
+- 🎮 Unity Game Development
+- ⚙️ ASP.NET Core
+- 🏛 Clean Architecture
+- 🌐 REST APIs
+- 📦 Entity Framework Core
+- 🔒 Authentication & Authorization
+- 🚀 Performance Optimization
+- 🧩 Software Design Patterns
+
+---
+
+# Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet" />
 </p>
 
-### Stats
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=8bitniksis&theme=graywhite)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=8bitniksis&theme=graywhite)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=8bitniksis&theme=graywhite)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=8bitniksis&theme=graywhite)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=8bitniksis&theme=graywhite&utcOffset=8)
+### Game Development
 
+<p>
+<img src="https://skillicons.dev/icons?i=unity" />
+</p>
 
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=dotnet" />
+<img src="https://skillicons.dev/icons?i=postgres" />
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,rider,visualstudio,vscode,postman" />
+</p>
+
+---
+
+# Engineering Principles
+
+```text
+✔ Clean Code
+✔ SOLID
+✔ Dependency Injection
+✔ Domain-Driven Design
+✔ RESTful APIs
+✔ Async/Await
+✔ Unit Testing
+✔ Code Reviews
+✔ Performance First
+✔ Maintainability
+```
+
+---
+
+# Featured Projects
+
+## 🎮 Unity Projects
+
+### Game Project
+
+Modern Unity project featuring:
+
+- Gameplay Systems
+- UI Architecture
+- Save System
+- Addressables
+- Object Pooling
+- Async Loading
+
+> Repository: Coming Soon
+
+---
+
+## ⚙️ Backend Projects
+
+### ASP.NET Core API
+
+Production-ready backend featuring:
+
+- Clean Architecture
+- JWT Authentication
+- Entity Framework Core
+- Repository Pattern
+- FluentValidation
+- Swagger
+- Docker
+- Logging
+
+> Repository: Coming Soon
+
+---
+
+# GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+# Current Focus
+
+- Building high-quality Unity applications
+- Improving backend architecture
+- Exploring .NET ecosystem
+- Learning advanced system design
+- Open Source contributions
+
+---
+
+# Currently Learning
+
+- .NET 8 / .NET 9
+- Vertical Slice Architecture
+- Microservices
+- Message Brokers
+- Distributed Systems
+- CI/CD
+- Kubernetes
+
+---
+
+# Philosophy
+
+> Simplicity scales better than cleverness.
+
+I believe software should be easy to understand before it becomes easy to extend.
+
+---
+
+<div align="center">
+
+### Thanks for visiting 👋
+
+*"First, make it work. Then make it right. Then make it fast."*
+
+</div>
