@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title">
+  <title id="title">Nikita · 8bitniksis — Software Engineer</title>
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff1b7"/><stop offset=".42" stop-color="#d8ae62"/>
+      <stop offset=".55" stop-color="#916035"/><stop offset="1" stop-color="#ecc879"/>
+    </linearGradient>
+    <radialGradient id="steel" cx=".28" cy=".2" r=".83">
+      <stop stop-color="#23548d"/><stop offset=".55" stop-color="#102c53"/><stop offset="1" stop-color="#060f20"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8ac4fa" opacity=".1"/>
+    </pattern>
+    <g id="wing" stroke="#271b16" stroke-width="3" fill="url(#gold)" stroke-linejoin="round">
+      <path d="M-23-32L-182-71L-161-45L-43-13Z"/>
+      <path d="M-40-13L-161-42L-139-19L-49-2Z"/>
+      <path d="M-45 0L-138-16L-118 5L-51 12Z"/>
+      <path d="M-45 15L-117 8L-98 26L-47 27Z"/>
+      <path d="M-43 30L-96 29L-76 45L-37 40Z"/>
+      <path d="M-39 44L-74 48L-54 59L-30 52Z"/>
+      <path d="M-21-19L-64-30L-56 26L-24 64Z"/>
+    </g>
+    <g id="corner" fill="#19273b" stroke="#bb9455">
+      <path d="M0 0H100L81 19H42L19 42V65L0 84Z"/>
+      <circle cx="16" cy="16" r="6" fill="url(#gold)"/>
+      <path d="M13 19L19 13" stroke="#483222" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="1200" height="300" fill="url(#steel)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <path fill="#771e24" stroke="#cea563" stroke-width="3" d="M156 0H304V233L230 280L156 233Z"/>
+  <path fill="none" stroke="#d7a865" d="M165 0V228L230 269L295 228V0M173 0V223L230 258L287 223V0"/>
+  <g transform="translate(230 150)">
+    <circle r="91" fill="#0c1a31" stroke="url(#gold)" stroke-width="5"/>
+    <circle r="81" fill="none" stroke="#e1bd7d" stroke-width="6" stroke-dasharray="2 8.6"/>
+    <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+    <path d="M-51-44L0-56L51-44L43 24Q39 50 0 74Q-39 50-43 24Z" fill="#102b55" stroke="url(#gold)" stroke-width="6"/>
+    <path d="M0-51V69Q36 47 39 23L46-40Z" fill="#09182e"/>
+    <path fill="#fff1cc" d="M-12-24H12V39L0 59L-12 39Z"/>
+    <path fill="#94a7ba" d="M0-24H12V39L0 59Z"/>
+    <path fill="url(#gold)" stroke="#261d19" stroke-width="2" d="M-6-77H6V-38L32-42L39-26L8-28L0-17L-8-28L-39-26L-32-42L-6-38Z"/>
+    <path fill="url(#gold)" d="M0-103L13-86L0-69L-13-86Z"/>
+  </g>
+  <g transform="translate(452 0)" fill="#e1bd7d">
+    <path stroke="#b48b50" d="M0 55V134M0 166V245M32 202H669"/>
+    <path d="M0 137L7 150L0 163L-7 150ZM669 196L675 202L669 208L663 202Z"/>
+    <text x="40" y="83" font-family="Consolas,monospace" font-size="26" letter-spacing="6">8BITNIKSIS</text>
+    <text x="33" y="179" fill="#fff1d2" font-family="Georgia,serif" font-size="110" font-weight="bold" letter-spacing="10">NIKITA</text>
+    <text x="40" y="246" font-family="Arial,sans-serif" font-weight="bold" font-size="26" letter-spacing="6">SOFTWARE ENGINEER</text>
+  </g>
+  <g fill="none" stroke="#cda565">
+    <rect x="6" y="6" width="1188" height="288" stroke-width="4"/>
+    <rect x="14" y="14" width="1172" height="272"/>
+  </g>
+  <use href="#corner"/><use href="#corner" transform="translate(1200 0) scale(-1 1)"/>
+  <use href="#corner" transform="translate(0 300) scale(1 -1)"/>
+  <use href="#corner" transform="translate(1200 300) scale(-1)"/>
+</svg>

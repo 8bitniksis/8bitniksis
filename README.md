@@ -1,174 +1,22 @@
-<div align="center">
+![Nikita · 8bitniksis — Software Engineer](assets/standard.svg)
 
-# Nikita
+I build **Unity tools** and **.NET services** in C#. My open-source work also covers **C++ rendering** and **Python** applications for market data and LLMs.
 
-### Unity Developer • .NET Backend Developer
+[Contact me on Telegram](https://t.me/senderst) · [Browse my repositories](https://github.com/8bitniksis?tab=repositories)
 
-Building scalable backend services and gameplay systems with C#.
+## Open-source contributions
 
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=flat&logo=telegram)](https://t.me/senderst)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-black?style=flat)](#)
+### [SungearEngine](https://github.com/Pixelfield-ru/SungearEngine) · C++ graphics
 
-</div>
+In [draft PR #25](https://github.com/Pixelfield-ru/SungearEngine/pull/25), I introduced a shared rendering interface for OpenGL 4.6 and Vulkan. I use the same test scene on both backends to compare shadows, transparency and post-processing.
 
----
+Earlier contributions include [issue templates](https://github.com/Pixelfield-ru/SungearEngine/pull/4) and [setup instructions](https://github.com/Pixelfield-ru/SungearEngine/pull/1), both merged.
 
-## About Me
+## Selected projects
 
-I'm a software developer specializing in **Unity** and **.NET**.
-
-I enjoy designing maintainable software, building backend APIs, and creating gameplay systems with clean architecture principles. I focus on writing code that is readable, testable, and scalable.
-
-### Areas of Interest
-
-- 🎮 Unity Game Development
-- ⚙️ ASP.NET Core
-- 🏛 Clean Architecture
-- 🌐 REST APIs
-- 📦 Entity Framework Core
-- 🔒 Authentication & Authorization
-- 🚀 Performance Optimization
-- 🧩 Software Design Patterns
-
----
-
-# Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=cs,dotnet" />
-</p>
-
-### Game Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=unity" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=dotnet" />
-<img src="https://skillicons.dev/icons?i=postgres" />
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,rider,visualstudio,vscode,postman" />
-</p>
-
----
-
-# Engineering Principles
-
-```text
-✔ Clean Code
-✔ SOLID
-✔ Dependency Injection
-✔ Domain-Driven Design
-✔ RESTful APIs
-✔ Async/Await
-✔ Unit Testing
-✔ Code Reviews
-✔ Performance First
-✔ Maintainability
-```
-
----
-
-# Featured Projects
-
-## 🎮 Unity Projects
-
-### Game Project
-
-Modern Unity project featuring:
-
-- Gameplay Systems
-- UI Architecture
-- Save System
-- Addressables
-- Object Pooling
-- Async Loading
-
-> Repository: Coming Soon
-
----
-
-## ⚙️ Backend Projects
-
-### ASP.NET Core API
-
-Production-ready backend featuring:
-
-- Clean Architecture
-- JWT Authentication
-- Entity Framework Core
-- Repository Pattern
-- FluentValidation
-- Swagger
-- Docker
-- Logging
-
-> Repository: Coming Soon
-
----
-
-# GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# Current Focus
-
-- Building high-quality Unity applications
-- Improving backend architecture
-- Exploring .NET ecosystem
-- Learning advanced system design
-- Open Source contributions
-
----
-
-# Currently Learning
-
-- .NET 8 / .NET 9
-- Vertical Slice Architecture
-- Microservices
-- Message Brokers
-- Distributed Systems
-- CI/CD
-- Kubernetes
-
----
-
-# Philosophy
-
-> Simplicity scales better than cleverness.
-
-I believe software should be easy to understand before it becomes easy to extend.
-
----
-
-<div align="center">
-
-### Thanks for visiting 👋
-
-*"First, make it work. Then make it right. Then make it fast."*
-
-</div>
+| Project | What I built |
+| :--- | :--- |
+| **[moex_iss](https://github.com/8bitniksis/moex_iss)** · Python | A typed client for Moscow Exchange market data. It handles pagination and retries, supports async requests and returns data as pandas DataFrames. |
+| **[CustomSDK](https://github.com/8bitniksis/CustomSDK)** · Unity | A runtime level editor that lets users build levels inside a standalone Unity application. The repository contains the Windows build. |
+| **[SmartMealService](https://github.com/8bitniksis/Task.SmartMeelService)** · C# / .NET 8 | HTTP and gRPC clients for the same service, a console demo and a WPF tool for managing Windows environment variables. |
+| **[Ticket classifier](https://github.com/8bitniksis/llm-engineering-cases/tree/main/01-ticket-classifier)** · Python | A support ticket classifier built with Claude on synthetic data. It limits concurrent LLM requests, retries failures and skips completed tickets after a restart. |
