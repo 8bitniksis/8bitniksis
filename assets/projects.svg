@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76">
+<defs>
+<linearGradient id="iron" x2="0" y2="1"><stop stop-color="#29303b"/><stop offset=".48" stop-color="#161a21"/><stop offset="1" stop-color="#0b0d12"/></linearGradient>
+<linearGradient id="brass" x2=".2" y2="1"><stop stop-color="#87653f"/><stop offset=".4" stop-color="#ffe7ad"/><stop offset="1" stop-color="#946838"/></linearGradient>
+<pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#fff" opacity=".025"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#iron)"/><rect width="100%" height="100%" fill="url(#grain)"/>
+<rect x="3" y="3" width="994" height="70" fill="none" stroke="url(#brass)" stroke-width="2"/>
+<g text-anchor="middle" fill="#f3e5c7" font-family="Georgia,serif"><path d="M23 0H107V59L65 74L23 59Z" fill="#67191b" stroke="url(#brass)" stroke-width="3"/>
+<path d="M30 0V54L65 67L100 54V0" fill="none" stroke="#bc8649"/>
+<text x="65" y="48" font-size="35" fill="#ffe2a2">III</text>
+<text x="137" y="50" text-anchor="start" font-size="34" letter-spacing="3">SELECTED PROJECTS</text>
+<path d="M664 38H965M702 43H925" stroke="#b48e59"/>
+<path d="M890 38L914 14L938 38L914 62Z" fill="#17181a" stroke="#d4ab69"/>
+<path d="M914 18L918 34L931 38L918 42L914 58L910 42L897 38L910 34Z" fill="url(#brass)"/></g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="152" viewBox="0 0 1000 152">
+<rect width="1000" height="152" fill="#10151f"/>
+<path d="M250 25V127M500 25V127M750 25V127" stroke="#917043"/>
+<g text-anchor="middle" font-family="Georgia,serif">
+<text x="125" y="80" fill="#f3d399" font-size="66">13</text>
+<text x="125" y="124" fill="#eee5d3" font-size="27">Original repos</text>
+<text x="375" y="80" fill="#f3d399" font-size="66">6</text>
+<text x="375" y="124" fill="#eee5d3" font-size="27">Languages</text>
+<text x="625" y="80" fill="#f3d399" font-size="66">22</text>
+<text x="625" y="124" fill="#eee5d3" font-size="27">Pull requests</text>
+<text x="875" y="80" fill="#f3d399" font-size="66">21</text>
+<text x="875" y="124" fill="#eee5d3" font-size="27">Merged PRs</text>
+</g></svg>

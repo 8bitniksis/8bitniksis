@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="52" viewBox="0 0 1000 52">
+<defs>
+<linearGradient id="iron" x2="0" y2="1"><stop stop-color="#29303b"/><stop offset=".48" stop-color="#161a21"/><stop offset="1" stop-color="#0b0d12"/></linearGradient>
+<linearGradient id="brass" x2=".2" y2="1"><stop stop-color="#87653f"/><stop offset=".4" stop-color="#ffe7ad"/><stop offset="1" stop-color="#946838"/></linearGradient>
+<pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#fff" opacity=".025"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#iron)"/><rect width="100%" height="100%" fill="url(#grain)"/>
+<rect x="3" y="3" width="994" height="46" fill="none" stroke="url(#brass)" stroke-width="2"/>
+<g text-anchor="middle" fill="#f3e5c7" font-family="Georgia,serif"><path stroke="#b9925a" d="M20 26H256M744 26H980"/><text x="500" y="34" fill="#dec18d" font-size="23" letter-spacing="5">✦  END OF TRANSMISSION  ✦</text></g></svg>
