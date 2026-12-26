@@ -1,4 +1,5 @@
 """Render public GitHub totals, excluding forks from repository and language counts."""
+import base64
 import json
 import subprocess
 from pathlib import Path
@@ -28,13 +29,17 @@ counts = [len(repos), len({repo["language"] for repo in repos if repo["language"
           pull_requests(""), pull_requests("+is:merged")]
 assert counts[0] > 0 and counts[2] >= counts[3] >= 0
 labels = ["Original repos", "Languages", "Pull requests", "Merged PRs"]
-svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="152" viewBox="0 0 1000 152">',
-       '<rect width="1000" height="152" fill="#0b2419"/>',
-       '<path d="M250 25V127M500 25V127M750 25V127" stroke="#917043"/>',
+frame = base64.b64encode(Path(__file__).with_name("frame.jpg").read_bytes()).decode()
+svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="202" viewBox="0 0 1000 202">',
+       '<defs><linearGradient id="gold" x2="0" y2="1">'
+       '<stop stop-color="#fff5d5"/><stop offset=".6" stop-color="#f2d394"/>'
+       '<stop offset="1" stop-color="#c88a48"/></linearGradient>',
+       f'<image id="frame" width="244" height="202" preserveAspectRatio="none" href="data:image/jpeg;base64,{frame}"/></defs>',
        '<g text-anchor="middle" font-family="Georgia,serif">']
 for i, (count, label) in enumerate(zip(counts, labels, strict=True)):
-    x = 125 + 250 * i
-    svg.append(f'<text x="{x}" y="80" fill="#f3d399" font-size="66">{count}</text>')
-    svg.append(f'<text x="{x}" y="124" fill="#eee5d3" font-size="27">{label}</text>')
+    size = min(90, 300 // len(str(count)))
+    svg.append(f'<g transform="translate({252 * i} 0)"><use href="#frame"/>')
+    svg.append(f'<text x="122" y="90" dominant-baseline="central" fill="url(#gold)" font-family="Times New Roman,serif" font-size="{size}" font-weight="bold">{count}</text>')
+    svg.append(f'<text x="122" y="181" fill="#fff0cf" font-size="29">{label}</text></g>')
 svg.append("</g></svg>")
 Path("assets/stats.svg").write_bytes(("\n".join(svg) + "\n").encode())
