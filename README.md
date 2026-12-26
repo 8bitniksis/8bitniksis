@@ -1,4 +1,4 @@
-![Nikita · 8bitniksis — Software Engineer](assets/nikita.png)
+![Nikita · 8bitniksis — Software Engineer · Dark Angels](assets/nikita.png)
 
 I build **Unity tools** and **.NET services** in C#. My open-source work also covers **C++ rendering** and **Python** applications for market data and LLMs.
 

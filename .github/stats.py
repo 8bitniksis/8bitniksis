@@ -29,7 +29,7 @@ counts = [len(repos), len({repo["language"] for repo in repos if repo["language"
 assert counts[0] > 0 and counts[2] >= counts[3] >= 0
 labels = ["Original repos", "Languages", "Pull requests", "Merged PRs"]
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="152" viewBox="0 0 1000 152">',
-       '<rect width="1000" height="152" fill="#10151f"/>',
+       '<rect width="1000" height="152" fill="#0b2419"/>',
        '<path d="M250 25V127M500 25V127M750 25V127" stroke="#917043"/>',
        '<g text-anchor="middle" font-family="Georgia,serif">']
 for i, (count, label) in enumerate(zip(counts, labels, strict=True)):
