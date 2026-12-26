@@ -21,12 +21,12 @@ Earlier contributions include [issue templates](https://github.com/Pixelfield-ru
 
 ## ![Selected projects](assets/projects.jpg)
 
-| Project | What I built |
-| :--- | :--- |
-| **[moex_iss](https://github.com/8bitniksis/moex_iss)** · Python | A typed client for Moscow Exchange market data. It handles pagination and retries, supports async requests and returns data as pandas DataFrames. |
-| **[CustomSDK](https://github.com/8bitniksis/CustomSDK)** · Unity | A runtime level editor that lets users build levels inside a standalone Unity application. The repository contains the Windows build. |
-| **[SmartMealService](https://github.com/8bitniksis/Task.SmartMeelService)** · C# / .NET 8 | HTTP and gRPC clients for the same service, a console demo and a WPF tool for managing Windows environment variables. |
-| **[Ticket classifier](https://github.com/8bitniksis/llm-engineering-cases/tree/main/01-ticket-classifier)** · Python | A support ticket classifier built with Claude on synthetic data. It limits concurrent LLM requests, retries failures and skips completed tickets after a restart. |
+<p align="center">
+  <a href="https://github.com/8bitniksis/moex_iss"><img width="404" src="assets/moex.svg" alt="moex_iss · Python — A typed client for Moscow Exchange market data. It handles pagination and retries, supports async requests and returns data as pandas DataFrames."></a>
+  <a href="https://github.com/8bitniksis/CustomSDK"><img width="404" src="assets/customsdk.svg" alt="CustomSDK · Unity — A runtime level editor that lets users build levels inside a standalone Unity application. The repository contains the Windows build."></a>
+  <a href="https://github.com/8bitniksis/Task.SmartMeelService"><img width="404" src="assets/smartmeal.svg" alt="SmartMealService · C# / .NET 8 — HTTP and gRPC clients for the same service, a console demo and a WPF tool for managing Windows environment variables."></a>
+  <a href="https://github.com/8bitniksis/llm-engineering-cases/tree/main/01-ticket-classifier"><img width="404" src="assets/tickets.svg" alt="Ticket classifier · Python — A support ticket classifier built with Claude on synthetic data. It limits concurrent LLM requests, retries failures and skips completed tickets after a restart."></a>
+</p>
 
 ## ![GitHub statistics](assets/record.jpg)
 
