@@ -7,11 +7,11 @@ I build **Unity tools** and **.NET services** in C#. My open-source work also co
   <a href="https://github.com/8bitniksis?tab=repositories"><b>ARCHIVES · Repositories</b></a>
 </p>
 
-## ![I · Technology arsenal](assets/armoury.svg)
+## ![Technology arsenal](assets/armoury.jpg)
 
 ![C#, .NET, Unity, C++, Vulkan, OpenGL, Python, pandas, PostgreSQL, Docker, Git and GitHub Actions](assets/tech.svg)
 
-## ![II · Open source](assets/engine.svg)
+## ![Open source](assets/engine.jpg)
 
 ### [SungearEngine](https://github.com/Pixelfield-ru/SungearEngine) · C++ graphics
 
@@ -19,7 +19,7 @@ In [draft PR #25](https://github.com/Pixelfield-ru/SungearEngine/pull/25), I int
 
 Earlier contributions include [issue templates](https://github.com/Pixelfield-ru/SungearEngine/pull/4) and [setup instructions](https://github.com/Pixelfield-ru/SungearEngine/pull/1), both merged.
 
-## ![III · Selected projects](assets/projects.svg)
+## ![Selected projects](assets/projects.jpg)
 
 | Project | What I built |
 | :--- | :--- |
@@ -28,10 +28,10 @@ Earlier contributions include [issue templates](https://github.com/Pixelfield-ru
 | **[SmartMealService](https://github.com/8bitniksis/Task.SmartMeelService)** · C# / .NET 8 | HTTP and gRPC clients for the same service, a console demo and a WPF tool for managing Windows environment variables. |
 | **[Ticket classifier](https://github.com/8bitniksis/llm-engineering-cases/tree/main/01-ticket-classifier)** · Python | A support ticket classifier built with Claude on synthetic data. It limits concurrent LLM requests, retries failures and skips completed tickets after a restart. |
 
-## ![IV · GitHub statistics](assets/record.svg)
+## ![GitHub statistics](assets/record.jpg)
 
 [![Public repositories, primary languages, authored pull requests and merged pull requests](assets/stats.svg)](https://github.com/8bitniksis/8bitniksis/actions/workflows/stats.yml)
 
 Public activity · Repositories and primary languages exclude forks · [View my pull requests](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3A8bitniksis)
 
-![End of transmission](assets/seal.svg)
+![End of transmission](assets/seal.jpg)
