@@ -18,9 +18,9 @@
 <path id="digit9" transform="translate(-22.11 39.50) scale(0.102597 -0.102597)" d="M381 624V341Q381 265 346.0 180.5Q311 96 275.0 48.0Q239 0 227 0Q202 0 162.5 12.5Q123 25 96 38L69 50V80H98Q149 80 204.5 160.0Q260 240 260 319Q150 270 134.5 270.0Q119 270 84.5 316.0Q50 362 50 395V677Q50 685 159.5 727.5Q269 770 293.5 770.0Q318 770 349.5 727.0Q381 684 381 624ZM210 678Q191 678 171 662V440Q171 408 189.5 387.0Q208 366 261 366V604Q261 678 210 678Z"><title>9</title></path>
 </defs>
 <g transform="translate(0 0)"><use href="#frame"/>
-<g transform="translate(122 88) scale(1)" fill="url(#gold)"><title>13</title>
+<g transform="translate(122 88) scale(1)" fill="url(#gold)"><title>14</title>
 <use href="#digit1" x="-28"/>
-<use href="#digit3" x="28"/>
+<use href="#digit4" x="28"/>
 </g><use href="#label0"/></g>
 <g transform="translate(252 0)"><use href="#frame"/>
 <g transform="translate(122 88) scale(1)" fill="url(#gold)"><title>6</title>
